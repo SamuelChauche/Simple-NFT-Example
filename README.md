@@ -1,11 +1,14 @@
-# 🏗 Scaffold-ETH 2
+# 🏗 Scaffold-ETH 2 - Intuition Edition
 
 <h4 align="center">
   <a href="https://docs.scaffoldeth.io">Documentation</a> |
-  <a href="https://scaffoldeth.io">Website</a>
+  <a href="https://scaffoldeth.io">Website</a> |
+  <a href="https://www.intuition.systems/">Intuition Systems</a>
 </h4>
 
-🧪 An open-source, up-to-date toolkit for building decentralized applications (dapps) on the Ethereum blockchain. It's designed to make it easier for developers to create and deploy smart contracts and build user interfaces that interact with those contracts.
+🧪 An open-source, up-to-date toolkit for building decentralized applications (dapps) on the Ethereum blockchain. This version is pre-configured to deploy directly on the **Intuition Testnet**.
+
+🌐 **Intuition Systems** is a protocol for building and composing semantic knowledge graphs on-chain. Learn more at [intuition.systems](https://www.intuition.systems/)
 
 ⚙️ Built using NextJS, RainbowKit, Hardhat, Wagmi, Viem, and Typescript.
 
@@ -124,9 +127,9 @@ yarn start
 
 ## Checkpoint 3: 💾 Deploy your contract! 🛰
 
-🛰 Ready to deploy to a public testnet?!?
+🛰 Ready to deploy to Intuition Testnet?!?
 
-> Change the defaultNetwork in `packages/hardhat/hardhat.config.ts` to `sepolia`.
+> The defaultNetwork in `packages/hardhat/hardhat.config.ts` is already set to `intuition`.
 
 ![chall-0-hardhat-config](https://github.com/scaffold-eth/se-2-challenges/assets/55535804/f94b47d8-aa51-46eb-9c9e-7536559a5d45)
 
@@ -142,21 +145,21 @@ You will be prompted to enter a password, which will be used to encrypt your pri
 
 ![chall-0-yarn-account](https://github.com/scaffold-eth/se-2-challenges/assets/2486142/c34df8c9-9793-4a76-849b-170fae7fd0f0)
 
-⛽️ You will need to send ETH to your deployer address with your wallet, or get it from a public faucet of your chosen network.
+⛽️ You will need to send TTRUST to your deployer address with your wallet, or get it from the Intuition Testnet faucet.
 
-> Some popular Sepolia faucets are the [Alchemy Faucet](https://sepoliafaucet.com/), [Infura Faucet](https://www.infura.io/faucet/sepolia), and [Google Cloud Faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia).
+> You can get TTRUST from the Intuition Testnet faucet or explorer at [https://explorer.testnet.intuition.lol](https://explorer.testnet.intuition.lol).
 
 > ⚔️ Side Quest: Keep a 🧑‍🎤 [punkwallet.io](https://punkwallet.io) on your phone's home screen and keep it loaded with testnet eth. 🧙‍♂️ You'll look like a wizard when you can fund your deployer address from your phone in seconds.
 
 🚀 Deploy your NFT smart contract with `yarn deploy`.
 
-> 💬 Hint: You can set the `defaultNetwork` in `hardhat.config.ts` to `sepolia` **OR** you can `yarn deploy --network sepolia`.
+> 💬 Hint: The `defaultNetwork` in `hardhat.config.ts` is already set to `intuition` **OR** you can `yarn deploy --network intuition`.
 
 ---
 
 ## Checkpoint 4: 🚢 Ship your frontend! 🚁
 
-> ✏️ Edit your frontend config in `packages/nextjs/scaffold.config.ts` to change the `targetNetwork` to `chains.sepolia` :
+> ✏️ The frontend config in `packages/nextjs/scaffold.config.ts` is already configured for `intuitionTestnet` :
 
 ![chall-0-scaffold-config](https://github.com/scaffold-eth/se-2-challenges/assets/12072395/ff03bda0-66c6-4907-a9ad-bc8587da8036)
 
@@ -203,13 +206,13 @@ For production-grade applications, it's recommended to obtain your own API keys 
 
 ## Checkpoint 5: 📜 Contract Verification
 
-You can verify your smart contract on Etherscan by running (`yarn verify --network network_name`) :
+You can verify your smart contract on the Intuition Testnet Explorer by running (`yarn verify --network network_name`) :
 
 ```
-yarn verify --network sepolia
+yarn verify --network intuition
 ```
 
-> It is okay if it says your contract is already verified. Copy the address of YourCollectable.sol and search it on sepolia Etherscan to find the correct URL you need to submit this challenge.
+> It is okay if it says your contract is already verified. Copy the address of YourCollectable.sol and search it on [Intuition Testnet Explorer](https://explorer.testnet.intuition.lol) to find the correct URL you need to submit this challenge.
 
 ## Checkpoint 6: 💪 Flex!
 
@@ -230,6 +233,8 @@ yarn verify --network sepolia
 > You can see your collection of shiny new NFTs on a testnet!
 
 (It can take a while before they show up, but here is an example:) https://testnets.opensea.io/assets/sepolia/0x17ed03686653917efa2194a5252c5f0a4f3dc49c/2
+
+> Note: Since this is deployed on Intuition Testnet (Chain ID: 13579), you may need to add the custom network to OpenSea or use the Intuition Testnet Explorer instead.
 
 ---
 
